@@ -34,8 +34,9 @@ Vault main juga mensyaratkan CI validate berhasil dan branch harus up-to-date se
 - Uji Git lokal: 16 catatan frontend/backend dibuat bersamaan tanpa tabrakan nama;
   seluruhnya bertahan sesudah sinkronisasi. Push tertinggal ditolak, rebase catatan
   berbeda berhasil, perubahan bertentangan pada PRD berhenti sebagai konflik.
-- CI Vault checks pertama di GitHub berhasil. Pengujian workflow memori ditambahkan
-  pada PR finalisasi; hasil akhir CI dan merge dicatat melalui catatan handoff.
+- CI GitHub PR #1 lulus, termasuk pemeriksaan vault dan uji memori concurrent.
+  PR finalisasi sudah di-merge melalui aturan normal. Catatan handoff ada di Memori/pm.
+  GitHub Checks menjadi sumber status pemeriksaan setiap commit selanjutnya.
 - Scan sederhana tidak menemukan pola kredensial di berkas yang dipublikasikan.
   Data mentah survei dan konfigurasi pribadi Obsidian tidak dimasukkan Git.
 
