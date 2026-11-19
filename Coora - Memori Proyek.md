@@ -10,7 +10,7 @@ Diperbarui 19 November 2026. Induk [[README]] · [[PRD]] · [[TRD]].
 - Frontend/backend mulai dari repository bootstrap; eksperimen tim boleh dipakai kembali setelah diperiksa.
 - Uji edit Google Docs/Sheets/Slides di dalam Coora serta voice dilaporkan telah dilakukan tim.
   Bootstrap ini belum memverifikasi kode atau deployment eksperimen dan tidak membuktikan produk penuh selesai.
-- Tiga repo private di akun 0xMinomus telah diminta: coora-frontend, coora-backend, coora-knowledge.
+- Tiga repo private di akun 0xMinomus sudah dibuat dan di-push: coora-frontend, coora-backend, coora-knowledge.
   Status aktual pembuatan/push dicatat di [[Coora - Status Repository]].
 - Akses anggota akan diatur sendiri oleh Andika nanti; tidak mengirim undangan pada sesi ini.
 - Anggota dapat mengerjakan perubahan rutin tanpa menunggu approval Andika.
