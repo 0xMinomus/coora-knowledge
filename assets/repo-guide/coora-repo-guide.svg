@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1560" viewBox="0 0 1680 1560" role="img" aria-labelledby="title desc">
+<title id="title">Panduan repo Coora</title>
+<desc id="desc">Tiga repo private; Anggra dan Art clone semuanya. AGENTS.md mengarahkan AI ke vault bersama. Perubahan sampai ke anggota lain setelah commit, push, merge PR dan pull. Gunakan worktree, branch dan catatan unik.</desc>
+<rect width="1680" height="1560" fill="#F7F7F4"/>
+<text x="80" y="106" font-family="Noto Sans, sans-serif" font-size="58" font-weight="700" fill="#19222B">Panduan repo Coora</text>
+<text x="80" y="155" font-family="Noto Sans, sans-serif" font-size="30" font-weight="400" fill="#606B73">2 repo kode + 1 vault bersama</text>
+<text x="1277" y="100" font-family="Noto Sans, sans-serif" font-size="28" font-weight="600" fill="#19222B">0xAlpha</text>
+<text x="1277" y="141" font-family="Noto Sans, sans-serif" font-size="24" font-weight="400" fill="#606B73">STACK 2026</text>
+<line x1="80" y1="193" x2="1600" y2="193" stroke="#D7DDE0" stroke-width="2"/>
+<text x="80" y="246" font-family="Noto Sans, sans-serif" font-size="23" font-weight="600" fill="#606B73">01   REPO DI GITHUB · SEMUA PRIVATE</text>
+<rect x="80" y="279" width="480" height="201" rx="8" fill="#FFFFFF" stroke="#D7DDE0" stroke-width="2"/>
+<text x="110" y="335" font-family="Noto Sans Mono, monospace" font-size="30" font-weight="600" fill="#19222B">coora-frontend</text>
+<text x="110" y="391" font-family="Noto Sans, sans-serif" font-size="30" font-weight="600" fill="#19222B">Anggra</text>
+<text x="110" y="438" font-family="Noto Sans, sans-serif" font-size="25" font-weight="400" fill="#606B73">UI/UX + Flutter/Dart</text>
+<rect x="600" y="279" width="480" height="201" rx="8" fill="#FFFFFF" stroke="#D7DDE0" stroke-width="2"/>
+<text x="630" y="335" font-family="Noto Sans Mono, monospace" font-size="30" font-weight="600" fill="#19222B">coora-backend</text>
+<text x="630" y="391" font-family="Noto Sans, sans-serif" font-size="30" font-weight="600" fill="#19222B">Art</text>
+<text x="630" y="438" font-family="Noto Sans, sans-serif" font-size="25" font-weight="400" fill="#606B73">Go + Supabase PostgreSQL</text>
+<rect x="1120" y="279" width="480" height="201" rx="8" fill="#EAF1F4" stroke="#245B75" stroke-width="2"/>
+<text x="1150" y="335" font-family="Noto Sans Mono, monospace" font-size="30" font-weight="600" fill="#245B75">coora-knowledge</text>
+<text x="1150" y="391" font-family="Noto Sans, sans-serif" font-size="30" font-weight="600" fill="#19222B">Seluruh tim</text>
+<text x="1150" y="438" font-family="Noto Sans, sans-serif" font-size="25" font-weight="400" fill="#606B73">PRD · TRD · PDF · memori</text>
+<text x="80" y="536" font-family="Noto Sans, sans-serif" font-size="29" font-weight="600" fill="#19222B">AGENTS.md di frontend/backend: AI baca + update vault bersama.</text>
+<text x="80" y="605" font-family="Noto Sans, sans-serif" font-size="23" font-weight="600" fill="#606B73">02   DI LAPTOP MASING-MASING</text>
+<rect x="80" y="636" width="744" height="280" rx="8" fill="#FFFFFF" stroke="#D7DDE0" stroke-width="2"/>
+<text x="112" y="686" font-family="Noto Sans, sans-serif" font-size="30" font-weight="600" fill="#19222B">Laptop Anggra</text>
+<text x="112" y="738" font-family="Noto Sans Mono, monospace" font-size="27" font-weight="400" fill="#606B73">coora-workspace/</text>
+<line x1="128" y1="757" x2="128" y2="878" stroke="#D7DDE0" stroke-width="2"/>
+<line x1="128" y1="769" x2="156" y2="769" stroke="#D7DDE0" stroke-width="2"/>
+<text x="170" y="778" font-family="Noto Sans Mono, monospace" font-size="27" font-weight="400" fill="#19222B">coora-frontend/</text>
+<line x1="128" y1="813" x2="156" y2="813" stroke="#D7DDE0" stroke-width="2"/>
+<text x="170" y="822" font-family="Noto Sans Mono, monospace" font-size="27" font-weight="400" fill="#19222B">coora-backend/</text>
+<line x1="128" y1="857" x2="156" y2="857" stroke="#D7DDE0" stroke-width="2"/>
+<text x="170" y="866" font-family="Noto Sans Mono, monospace" font-size="27" font-weight="400" fill="#245B75">coora-knowledge/</text>
+<rect x="856" y="636" width="744" height="280" rx="8" fill="#FFFFFF" stroke="#D7DDE0" stroke-width="2"/>
+<text x="888" y="686" font-family="Noto Sans, sans-serif" font-size="30" font-weight="600" fill="#19222B">Laptop Art</text>
+<text x="888" y="738" font-family="Noto Sans Mono, monospace" font-size="27" font-weight="400" fill="#606B73">coora-workspace/</text>
+<line x1="904" y1="757" x2="904" y2="878" stroke="#D7DDE0" stroke-width="2"/>
+<line x1="904" y1="769" x2="932" y2="769" stroke="#D7DDE0" stroke-width="2"/>
+<text x="946" y="778" font-family="Noto Sans Mono, monospace" font-size="27" font-weight="400" fill="#19222B">coora-frontend/</text>
+<line x1="904" y1="813" x2="932" y2="813" stroke="#D7DDE0" stroke-width="2"/>
+<text x="946" y="822" font-family="Noto Sans Mono, monospace" font-size="27" font-weight="400" fill="#19222B">coora-backend/</text>
+<line x1="904" y1="857" x2="932" y2="857" stroke="#D7DDE0" stroke-width="2"/>
+<text x="946" y="866" font-family="Noto Sans Mono, monospace" font-size="27" font-weight="400" fill="#245B75">coora-knowledge/</text>
+<text x="80" y="966" font-family="Noto Sans, sans-serif" font-size="28" font-weight="400" fill="#606B73">Keduanya clone ketiga repo. Aplikasi Obsidian opsional.</text>
+<text x="80" y="1037" font-family="Noto Sans, sans-serif" font-size="23" font-weight="600" fill="#606B73">03   CARA PERUBAHAN SAMPAI KE TEMAN</text>
+<rect x="80" y="1070" width="432" height="120" rx="8" fill="#FFFFFF" stroke="#D7DDE0" stroke-width="2"/>
+<text x="108" y="1119" font-family="Noto Sans, sans-serif" font-size="31" font-weight="600" fill="#19222B">Art</text>
+<text x="108" y="1162" font-family="Noto Sans, sans-serif" font-size="25" font-weight="400" fill="#606B73">commit + push</text>
+<rect x="624" y="1070" width="432" height="120" rx="8" fill="#FFFFFF" stroke="#D7DDE0" stroke-width="2"/>
+<text x="652" y="1119" font-family="Noto Sans, sans-serif" font-size="31" font-weight="600" fill="#19222B">GitHub</text>
+<text x="652" y="1162" font-family="Noto Sans, sans-serif" font-size="25" font-weight="400" fill="#606B73">PR, lalu merge ke main</text>
+<rect x="1168" y="1070" width="432" height="120" rx="8" fill="#FFFFFF" stroke="#D7DDE0" stroke-width="2"/>
+<text x="1196" y="1119" font-family="Noto Sans, sans-serif" font-size="31" font-weight="600" fill="#19222B">Anggra</text>
+<text x="1196" y="1162" font-family="Noto Sans, sans-serif" font-size="25" font-weight="400" fill="#606B73">git pull repo terkait</text>
+<line x1="540" y1="1130" x2="595" y2="1130" stroke="#606B73" stroke-width="3"/>
+<line x1="583" y1="1121" x2="595" y2="1130" stroke="#606B73" stroke-width="3"/>
+<line x1="583" y1="1139" x2="595" y2="1130" stroke="#606B73" stroke-width="3"/>
+<line x1="1084" y1="1130" x2="1139" y2="1130" stroke="#606B73" stroke-width="3"/>
+<line x1="1127" y1="1121" x2="1139" y2="1130" stroke="#606B73" stroke-width="3"/>
+<line x1="1127" y1="1139" x2="1139" y2="1130" stroke="#606B73" stroke-width="3"/>
+<text x="80" y="1248" font-family="Noto Sans, sans-serif" font-size="31" font-weight="700" fill="#19222B">Tidak otomatis berubah di laptop teman.</text>
+<text x="80" y="1292" font-family="Noto Sans, sans-serif" font-size="28" font-weight="400" fill="#606B73">Pull coora-knowledge untuk catatan; pull coora-backend untuk backend.</text>
+<line x1="80" y1="1342" x2="1600" y2="1342" stroke="#D7DDE0" stroke-width="2"/>
+<text x="80" y="1395" font-family="Noto Sans, sans-serif" font-size="29" font-weight="600" fill="#19222B">Kurangi bentrok catatan</text>
+<text x="80" y="1440" font-family="Noto Sans, sans-serif" font-size="27" font-weight="400" fill="#606B73">Worktree/branch sendiri · file unik per area · koordinasikan PRD/TRD</text>
+<text x="80" y="1493" font-family="Noto Sans, sans-serif" font-size="26" font-weight="400" fill="#245B75">AGENTS.md hanya diubah dengan izin Andika.</text>
+</svg>
