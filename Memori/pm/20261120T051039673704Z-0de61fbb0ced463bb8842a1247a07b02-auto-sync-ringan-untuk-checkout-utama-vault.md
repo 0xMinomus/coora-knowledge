@@ -4,7 +4,7 @@
 - Area: pm
 - Status: implementasi atas instruksi Andika; tidak memasang autostart
 - Branch: memory/pm/auto-sync-20261120
-- Referensi kode: Belum ada; isi SHA/PR bila relevan
+- Referensi kode: https://github.com/0xMinomus/coora-knowledge/pull/4 (skrip commit 426b376)
 - Terkait: [[PRD]] · [[TRD]] · [[Coora - Memori Proyek]]
 
 ## Konteks dan perubahan
@@ -27,7 +27,9 @@ Sekali cek nyata pada clone utama ke GitHub selesai sekitar 1,23 detik;
 puncak RSS terukur 41.168 KiB. Sampel idle Python: VmRSS:	   18520 kB,
 0 tambahan tick CPU selama 3 detik. Ini pengukuran lokal, bukan jaminan semua mesin.
 Loop uji dihentikan sesudah pengukuran; tidak ada layanan terus-menerus yang dipasang.
-CI lintas OS ditambahkan; hasil setiap commit dapat diperiksa melalui GitHub Actions.
+CI pada commit skrip 426b376 lulus di ubuntu-latest, windows-latest dan macos-latest
+(masing-masing 19 kasus); validasi vault juga lulus. Hasil aktual: PR #4 / GitHub Actions.
+Pembaruan catatan ini tidak mengubah skrip yang diuji.
 
 ## Keterbatasan dan handoff
 
