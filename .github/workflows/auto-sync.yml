@@ -1,0 +1,28 @@
+name: Auto-sync tests
+on:
+  push:
+    paths:
+      - tools/auto_sync.py
+      - tools/test_auto_sync.py
+      - .github/workflows/auto-sync.yml
+  pull_request:
+    paths:
+      - tools/auto_sync.py
+      - tools/test_auto_sync.py
+      - .github/workflows/auto-sync.yml
+permissions:
+  contents: read
+jobs:
+  sync-tests:
+    name: Sync tests (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/test_auto_sync.py
