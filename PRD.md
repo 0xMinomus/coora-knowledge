@@ -63,6 +63,27 @@ Coora tidak mengklaim setiap fitur unik atau manfaatnya sudah terukur.
 FR-19 menurunkan kebutuhan evaluasi pada abstrak final, bukan janji sistem optimasi jadwal otomatis.
 Integrasi Google Calendar dua arah tidak otomatis menjadi komitmen hanya karena ada kalender bersama.
 
+## Usulan setelah semifinal — belum disepakati tim
+
+Usulan Anggra (UI/UX + frontend), 22 November 2026, sebagai perluasan FR-12.
+Status: **pending**, belum disetujui Andika/Art. Ini bukan komitmen PDF abstrak final;
+jangan dikerjakan sebelum semifinal dan jangan menggeser pembuktian ulang voice audio (FR-12).
+
+| ID | Kebutuhan | Bukti penerimaan minimum yang diusulkan |
+| --- | --- | --- |
+| FR-20 | Kamera di voice room | Peserta voice bisa menyalakan/mematikan kamera; kamera mati saat bergabung; video peserta lain tampil; izin kamera ditolak atau kamera tidak ada ditangani tanpa memutus audio |
+| FR-21 | Berbagi layar di voice room | Peserta bisa membagikan layar/jendela/tab lalu menghentikannya; peserta lain melihat siapa yang berbagi; di peramban yang tidak mendukung berbagi layar, tombolnya dinonaktifkan dengan keterangan |
+
+Dasar: analisis survei lama di Arsip hanya memuat tema kualitatif "kenyamanan voice/screen share"
+dari jawaban terbuka, tanpa klaim frekuensi; ini bukan bukti kebutuhan terukur.
+Catatan teknis: backend voice memakai LiveKit (`internal/realtime/livekit.go`, coora-backend
+origin/main `57aba8f`). Token memberi `canPublish: true` tanpa `canPublishSources`, jadi dari sisi
+token jenis track belum dibatasi. Belum diuji: kredensial LiveKit masih kosong dan frontend voice belum dibuat.
+Seperti audio, video dan layar tidak direkam atau disimpan. FR-13 tetap hanya audio atas persetujuan;
+video dan layar tidak dikirim ke AI.
+Keputusan terbuka: jumlah kamera/berbagi layar bersamaan, kualitas video dan kuota LiveKit,
+audio sistem saat berbagi layar, serta apakah masuk paket Final Day atau dikerjakan setelah lomba.
+
 ## Pembagian fase
 
 Semifinal: target abstrak adalah menyelesaikan/menguji workspace inti, undangan, chat,
@@ -90,6 +111,10 @@ Laporkan ukuran sampel, kondisi, dan keterbatasan. Belum ada hasil manfaat teruk
 
 Mobile/desktop, monetisasi, dashboard analitik mendalam, lampiran kompleks,
 AI di seluruh produk, optimasi rapat otomatis dan integrasi Calendar penuh belum dijanjikan.
+Ekspor laporan proyek (PDF/CSV), yang sebelumnya menjadi Final 3 pada
+[[20261120T062445047245Z-0beb5da012ce4fee9ae4f5b00b9d168c-scope-semifinal-dan-tiga-paket-final-disetujui-andika|keputusan PM 20 November]],
+diminta Anggra dihapus dari scope pada 22 November 2026. Status: **pending**, menunggu konfirmasi Andika.
+Rancangan alurnya (lane N, layar F-33) sudah dihapus dari file desain.
 
 ## Keputusan yang masih diperlukan
 
