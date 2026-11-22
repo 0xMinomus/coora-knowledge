@@ -28,7 +28,7 @@ serta tata letak voice room dibuat mirip Discord. Semua perubahan ada di
 - Ikon baru (penanda, implementasi tetap Lucide): `video`, `video-off`, `screen-share`, `mic-off`, `phone-off`.
 - Komponen Voice bar (sidebar) mengikuti panel suara Discord: tombol putus (phone-off) di baris status,
   lalu tiga tombol ikon setara lebar: mic, kamera, layar. Label teks "Bisukan/Aktifkan" dihapus;
-  status dibaca dari ikon dan warna. Instance Voice bar hanya ada di keluarga F-16 dan contoh design system.
+  status dibaca dari ikon dan warna. Warnanya mode terang (bukan lagi `bg/inverse`). Instance Voice bar hanya ada di keluarga F-16 dan contoh design system.
 
 **Page 04 Final Design, baris y3400.**
 - F-16 Voice room dirombak dengan tata letak ala Discord, tetap mode terang (Anggra menolak versi gelap
@@ -53,7 +53,9 @@ serta tata letak voice room dibuat mirip Discord. Semua perubahan ada di
 - Semua warna memakai variabel token/primitif yang sudah ada; tidak ada variabel baru.
 - Versi gelap (`neutral/950`) sempat dibuat lalu diganti mode terang atas permintaan Anggra; ukuran tile
   diturunkan ke 476 × 268 karena grid 549 px memotong garis atas tile 1,5 px.
-- Komponen Voice bar di sidebar tetap gelap (`bg/inverse`), sesuai design system sejak awal.
+- Komponen Voice bar di sidebar juga dibuat terang atas permintaan Anggra: `bg/surface` + garis
+  `border/default`, teks `text/primary`/`text/secondary`, titik terhubung `status/success`, tombol
+  `bg/subtle`, tombol aktif `accent/default`. Deskripsi token `bg/inverse` tidak lagi menyebut voice bar.
 - File disimpan; PNG diekspor ulang: F-16, F-16b, F-16c, F-16d, User flow 02, 03, 04 (1x).
 - Tidak ada kode Flutter, uji kamera/berbagi layar, atau uji LiveKit.
 - Validasi catatan: `py -3 tools/check_vault.py` dan `git diff --cached --check`.
