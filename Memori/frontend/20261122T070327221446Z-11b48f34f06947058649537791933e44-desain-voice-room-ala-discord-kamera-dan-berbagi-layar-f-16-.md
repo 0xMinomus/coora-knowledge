@@ -28,7 +28,11 @@ serta tata letak voice room dibuat mirip Discord. Semua perubahan ada di
 - Ikon baru (penanda, implementasi tetap Lucide): `video`, `video-off`, `screen-share`, `mic-off`, `phone-off`.
 - Komponen Voice bar (sidebar) mengikuti panel suara Discord: tombol putus (phone-off) di baris status,
   lalu tiga tombol ikon setara lebar: mic, kamera, layar. Label teks "Bisukan/Aktifkan" dihapus;
-  status dibaca dari ikon dan warna. Warnanya mode terang (bukan lagi `bg/inverse`). Instance Voice bar hanya ada di keluarga F-16 dan contoh design system.
+  status dibaca dari ikon dan warna. Warnanya mode terang (bukan lagi `bg/inverse`). Teks ruang
+  di voice bar kini hanya nama workspace ("RPL · Kelompok 3"); jumlah peserta cukup di bar atas voice room,
+  karena teks panjang terpotong di lebar 154 px.
+- Komponen set "Menu workspace (sidebar)" dipindah dari page 04 ke kartu "Navigasi sidebar dan voice bar"
+  di section 05; 14 instance di page 04 tetap terhubung. Deskripsi kartu menjelaskan properti Aktif. Instance Voice bar hanya ada di keluarga F-16 dan contoh design system.
 
 **Page 04 Final Design, baris y3400.**
 - F-16 Voice room dirombak dengan tata letak ala Discord, tetap mode terang (Anggra menolak versi gelap
