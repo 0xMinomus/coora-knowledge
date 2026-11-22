@@ -31,15 +31,18 @@ serta tata letak voice room dibuat mirip Discord. Semua perubahan ada di
   status dibaca dari ikon dan warna. Instance Voice bar hanya ada di keluarga F-16 dan contoh design system.
 
 **Page 04 Final Design, baris y3400.**
-- F-16 Voice room dirombak: panggung gelap (`neutral/950`), bar atas berisi nama ruang, jumlah peserta,
-  durasi, dan chip "Audio dan video tidak direkam"; tile peserta 16:9 (480 × 270, `neutral/800`) dengan
-  avatar di tengah dan label nama di kiri bawah; peserta yang bicara diberi garis `telur-asin/400` 3 px;
-  bar kontrol bulat di tengah bawah (mic, kamera, layar, pemisah, putus merah) dengan tooltip
-  "Nyalakan kamera" untuk menunjukkan tombol ikon punya label saat hover.
-- F-16b kamera aktif (x7700): tile Dewi berisi video (siluet placeholder), tombol kamera putih = aktif.
+- F-16 Voice room dirombak dengan tata letak ala Discord, tetap mode terang (Anggra menolak versi gelap
+  pertama): panggung `bg/subtle`, bar atas berisi nama ruang, jumlah peserta, durasi, dan chip
+  "Audio dan video tidak direkam"; tile peserta 16:9 (476 × 268, `bg/surface` + garis `border/default`)
+  dengan avatar di tengah dan label nama di kiri bawah; peserta yang bicara diberi garis `accent/strong`
+  3 px; bar kontrol bulat putih di tengah bawah (mic, kamera, layar, pemisah, putus merah) dengan tooltip
+  gelap "Nyalakan kamera" untuk menunjukkan tombol ikon punya label saat hover. Tombol aktif memakai
+  `accent/default`, mic dibisukan memakai `status/danger-bg` + ikon merah.
+- F-16b kamera aktif (x7700): tile Dewi berisi video (siluet placeholder) dengan label nama gelap agar
+  terbaca di atas video; tombol kamera hijau telur asin = menyala.
 - F-16c berbagi layar (x9240): sorotan besar berisi jendela dokumen yang dibagikan, lencana LIVE dan
   "Layar Dewi", banner "Kamu sedang berbagi jendela ini" + tombol "Berhenti berbagi", strip peserta
-  176 × 99 di bawahnya; tombol layar putih = sedang berbagi.
+  176 × 99 di bawahnya; tombol layar hijau telur asin = sedang berbagi.
 - F-16d kamera diblokir (x10780): toast merah muda di atas bar kontrol ("Kamera diblokir peramban",
   cara mengizinkan, tombol Coba lagi) dan titik merah pada tombol kamera.
 
@@ -48,6 +51,9 @@ serta tata letak voice room dibuat mirip Discord. Semua perubahan ada di
 - Tiap layar dicek lewat screenshot FigCraft setelah dirakit; F-16c sempat memotong strip peserta 5 px
   dan caption gambar tertimpa banner, keduanya diperbaiki (sorotan 778 × 438).
 - Semua warna memakai variabel token/primitif yang sudah ada; tidak ada variabel baru.
+- Versi gelap (`neutral/950`) sempat dibuat lalu diganti mode terang atas permintaan Anggra; ukuran tile
+  diturunkan ke 476 × 268 karena grid 549 px memotong garis atas tile 1,5 px.
+- Komponen Voice bar di sidebar tetap gelap (`bg/inverse`), sesuai design system sejak awal.
 - File disimpan; PNG diekspor ulang: F-16, F-16b, F-16c, F-16d, User flow 02, 03, 04 (1x).
 - Tidak ada kode Flutter, uji kamera/berbagi layar, atau uji LiveKit.
 - Validasi catatan: `py -3 tools/check_vault.py` dan `git diff --cached --check`.
