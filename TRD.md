@@ -32,11 +32,11 @@ Mekanisme editor web yang telah diuji tim perlu dicatat dan diuji ulang pada Flu
 - Kontrak belum diimplementasikan saat bootstrap; frontend boleh memakai mock berlabel.
   Catat SHA kontrak yang digunakan, dan uji dengan backend nyata sebelum klaim integrasi.
 
-## Struktur kode yang disarankan, belum dibuat
+## Struktur kode
 
-Frontend: lib/app, lib/features, lib/shared; test untuk perilaku penting.
-Backend: cmd/api, internal/auth, internal/workspace, internal/task, internal/chat,
-internal/schedule, internal/google, internal/ai; migrations dan api.
+Frontend: `lib/app`, `lib/core`, `lib/features`, `lib/shared`; `test/` untuk pengujian.
+Backend: `cmd/api`, `internal/auth`, `internal/workspace`, `internal/task`, `internal/chat`,
+`internal/schedule`, `internal/google`, `internal/ai`; `migrations` dan `api`.
 Jangan menambah framework/dependency sebelum versi dan alasan pemilihannya dicatat.
 
 ## Identitas dan otorisasi
