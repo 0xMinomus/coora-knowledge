@@ -15,17 +15,11 @@ Vault berisi PRD v0.3, TRD v0.1, roadmap, memori aktif dan arsip lama.
 
 ## Proteksi yang aktif
 
-GitHub menerima branch protection main pada ketiga repository:
-required pull request reviews aktif, require_code_owner_reviews=true,
-required_approving_review_count=0; force-push dan penghapusan branch main dilarang.
-CODEOWNERS melindungi AGENTS.md dan file kepemilikannya di bawah 0xMinomus.
-Frontend/backend juga mencakup instruksi bersarang dan AGENTS.override.md.
-Pada vault, aturan GitHub saat bootstrap mencakup AGENTS.md root dan CODEOWNERS.
-Artinya perubahan biasa dapat melalui PR tanpa approval wajib Andika;
-perubahan file instruksi yang dimiliki memerlukan review owner.
-Owner/admin tetap memiliki bypass administrasi; proteksi bukan penguncian mutlak.
-Aturan AI tetap mewajibkan izin eksplisit pengguna sebelum mengubah AGENTS.md.
-Vault main juga mensyaratkan CI validate berhasil dan branch harus up-to-date sebelum merge.
+Diperbarui **25 November 2026** atas instruksi Andika:
+- Pada ketiga repository (`coora-frontend`, `coora-backend`, `coora-knowledge`), persyaratan **Pull Request (`required_pull_request_reviews`) dan required status checks pada `main` telah dilepas** agar anggota tim dan AI dapat melakukan `git push` langsung ke `main` tanpa harus membuat PR terlebih dahulu.
+- **Force-push (`allow_force_pushes=false`) dan penghapusan branch `main` (`allow_deletions=false`) tetap dilarang.**
+- `CODEOWNERS` tetap mencatat kepemilikan `AGENTS.md`, dan aturan AI tetap mewajibkan izin eksplisit Andika sebelum mengubah `AGENTS.md`.
+- Pemeriksaan CI GitHub Actions pada `coora-knowledge` tetap berjalan otomatis pada setiap `push` ke `main`; AI wajib menjalankan `tools/check_vault.py` secara lokal sebelum push.
 
 ## Verifikasi
 

@@ -32,51 +32,33 @@ sumber, commit/PR serta verifikasi aktual. Jangan mengarang hasil pengujian.
 Setiap pekerjaan bermakna wajib diakhiri dengan memori; bila push gagal, laporkan bahwa
 memori masih lokal/belum digabung dan berikan path/branch/PR.
 
-## Publikasi memori otomatis — wajib setelah pekerjaan bermakna
+## Publikasi langsung ke main (tanpa PR) — wajib setelah pekerjaan bermakna
 
-Andika mengizinkan alur ini pada 20 November 2026. Tanpa menunggu perintah
-commit/push tambahan, AI wajib menuntaskan publikasi catatan rutin milik sesi sendiri
-ke repository coora-knowledge setelah perubahan bermakna, hasil uji, keputusan atau handoff.
-Otomatisasi ini khusus memori knowledge; tidak mengizinkan push kode produk tanpa konteks tugas.
+Berdasarkan izin Andika pada 20 November 2026 dan pembaruan alur pada **25 November 2026**:
+**AI tidak perlu membuat Pull Request (PR)** untuk catatan memori rutin maupun pekerjaan di repo kode (`coora-frontend`, `coora-backend`, `coora-knowledge`). Perubahan langsung di-commit dan di-push ke branch `main`.
 
-1. Gunakan worktree/branch knowledge unik sesuai area; baca protokol memori terlebih dahulu.
-2. Buat catatan Markdown unik melalui tools/new_memory.py; tulis bukti, status, sumber,
-   commit/PR kode bila ada, keterbatasan dan handoff. Jangan membuat catatan kosong/berulang.
-3. Periksa diff dan staged files agar hanya berkas sesi sendiri yang masuk; jangan ikut
-   mengirim secret, data pribadi, pekerjaan orang lain, PDF atau dokumen inti tanpa izin terkait.
-   Jalankan tools/check_vault.py; jika lulus, stage path eksplisit dan buat commit deskriptif.
-4. Fetch origin, sinkronkan branch dengan origin/main tanpa force-push, validasi ulang jika
-   isi berubah, lalu push branch knowledge. Buat atau gunakan PR sesi itu ke main dan
-   tunggu pemeriksaan wajib pada head commit terbaru.
-5. Untuk PR yang hanya berisi catatan rutin sendiri, tanpa konflik/keputusan terbuka/review
-   wajib yang belum terpenuhi, gabungkan melalui PR normal setelah pemeriksaan berhasil.
-   Gunakan gh pr merge --squash --match-head-commit SHA_TERUJI; verifikasi state MERGED
-   dan commit tercantum pada origin/main. Jangan menyatakan terkirim ke main hanya karena push.
-6. Laporkan path catatan, branch, commit dan URL PR beserta status aktual:
-   lokal saja, pushed/PR pending, atau merged ke main.
+1. Gunakan worktree/branch unik `memory/<area>/<id-unik>` bila memakai `tools/new_memory.py` (atau file unik langsung di `Memori/<area>/` bila bekerja di `main`); baca protokol memori terlebih dahulu.
+2. Buat catatan Markdown unik; tulis bukti, status, sumber, SHA commit kode bila ada, keterbatasan dan handoff. Jangan membuat catatan kosong/berulang.
+3. Periksa `git diff` dan staged files agar hanya berkas sesi sendiri yang masuk; jangan ikut mengirim secret, data pribadi, pekerjaan orang lain, PDF atau dokumen inti tanpa izin terkait.
+   Jalankan `tools/check_vault.py`; jika lulus, stage path eksplisit dan buat commit deskriptif.
+4. `git fetch origin`, sinkronkan dengan `origin/main` (`git rebase origin/main` atau `git pull --rebase origin main` tanpa force-push), validasi ulang jika isi berubah, lalu **langsung push ke `main`** (`git push origin HEAD:main` dari worktree/branch, atau `git push origin main` bila di `main`).
+5. Verifikasi commit sudah tercantum pada `origin/main`. Jangan menyatakan terkirim ke `main` sebelum `git push` sukses.
+6. Laporkan path catatan, commit SHA, dan status aktual: lokal saja atau sudah pushed ke `main`.
 
-PRD/TRD, scope lintas domain, AGENTS.md dan dokumen inti bukan catatan rutin yang boleh
-langsung digabung otomatis. Izin khusus Andika dan koordinasi/review tetap berlaku.
-Jangan push langsung ke main, memakai --admin, melemahkan proteksi, force-push, reset/stash
-pekerjaan orang lain atau menyelesaikan konflik makna dengan overwrite.
-Jika akses/network/auth/tool/CI/review menghalangi, simpan kemajuan, laporkan kendala
-serta langkah selanjutnya; jangan mengarang sukses atau mengulang tanpa batas.
-Git, Python dan akses GitHub harus tersedia; gunakan gh yang sudah login untuk PR,
-atau konektor GitHub yang setara. Tetap patuhi sandbox dan persetujuan environment AI.
-Instruksi ini bekerja ketika AI menjalankan tugas, bukan daemon pengunggah semua edit Obsidian.
-tools/auto_sync.py tetap hanya mengambil pembaruan; AI lain harus membaca ulang memori terbaru.
+PRD/TRD, scope lintas domain, `AGENTS.md` dan dokumen inti bukan catatan rutin yang boleh diubah sepihak tanpa koordinasi/izin terkait.
+Tetap dilarang: force-push (`--force`), menghapus branch `main`, reset/stash pekerjaan orang lain, atau menyelesaikan konflik makna dengan overwrite.
+Jika akses/network/auth/konflik menghalangi, simpan kemajuan, laporkan kendala serta langkah selanjutnya; jangan mengarang sukses atau mengulang tanpa batas.
+`tools/auto_sync.py` tetap hanya mengambil pembaruan; AI lain harus selalu menarik/membaca ulang `origin/main` terbaru sebelum bekerja.
 
 ## Hindari bentrok
 
-Ikuti protokol worktree/branch terpisah untuk setiap agen yang aktif.
-Catatan sesi normal bersifat tambahan: buat file unik melalui tools/new_memory.py
-di Memori/frontend, Memori/backend, Memori/qa atau Memori/pm.
+Ikuti format penamaan unik dan sinkronisasi `origin/main` sebelum push untuk setiap agen yang aktif.
+Catatan sesi normal bersifat tambahan: buat file unik melalui `tools/new_memory.py`
+di `Memori/frontend`, `Memori/backend`, `Memori/qa` atau `Memori/pm`.
 Jangan otomatis mengedit file memori sesi milik agen lain atau dokumen inti bersama.
-Perubahan lintas domain/PRD/TRD harus dikoordinasikan dan masuk PR terpisah.
-Fetch sebelum mulai; sinkronkan branch sebelum merge; jangan force-push atau memilih
+Perubahan lintas domain/PRD/TRD harus dikoordinasikan dengan penanggung jawab.
+Fetch sebelum mulai; sinkronkan (`pull --rebase`) sebelum push ke `main`; jangan force-push atau memilih
 versi ours/theirs secara massal. Konflik makna memerlukan keputusan manusia.
-Lock lokal bukan lock lintas komputer; Git menolak push yang tertinggal, bukan menjamin bebas konflik.
-Tim boleh menggabungkan PR rutin tanpa menunggu approval Andika.
 
 ## Akurasi dan bahasa
 
