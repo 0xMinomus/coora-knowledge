@@ -1,6 +1,6 @@
 # HANDOFF.md — Universal Backend Handoff (`coora-backend` v0.4)
 
-Terakhir diperbarui: **2026-11-26** · Repo Backend: `0xMinomus/coora-backend` (`main` @ `7882497`) · Host Produksi: `https://20-205-4-142.sslip.io` · Terkait: [[PRD]] · [[TRD]] · [[Coora - Memori Proyek]] · [ENDPOINT.md](ENDPOINT.md) · [PROGRESS.md](PROGRESS.md) · [README.md](README.md)
+Terakhir diperbarui: **2026-11-26** · Repo Backend: `0xMinomus/coora-backend` (`main` @ `0a0418e`) · Host Produksi: `https://20-205-4-142.sslip.io` · Terkait: [[PRD]] · [[TRD]] · [[Coora - Memori Proyek]] · [ENDPOINT.md](ENDPOINT.md) · [PROGRESS.md](PROGRESS.md) · [README.md](README.md)
 
 > **Aturan File Ini**: Ini adalah **satu-satunya file `HANDOFF.md` universal** untuk koordinasi backend → frontend & deployment (hanya berisi kondisi/command aktif dan hal-hal yang **belum/sedang** perlu diadaptasi di `coora-frontend`; item yang sudah selesai diimplementasi di frontend tidak lagi ditumpuk di sini).
 
