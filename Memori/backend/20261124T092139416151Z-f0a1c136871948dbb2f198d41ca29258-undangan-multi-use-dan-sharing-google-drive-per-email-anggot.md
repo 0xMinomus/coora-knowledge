@@ -5,7 +5,7 @@
 - Status: merged ke `coora-backend` `main`; menunggu rebuild `coora-api.exe` di VM Azure
 - Branch: memory/backend/reusable-invites-user-drive-20261124
 - Referensi kode: `0xMinomus/coora-backend` PR #16 (`https://github.com/0xMinomus/coora-backend/pull/16`, commit `ad4ecf9`)
-- Terkait: [[PRD]] · [[TRD]] · [[Coora - Memori Proyek]] · [[20261124T084647310558Z-82f361db9ae7420fb4b2bc3d288872b7-handoff-fix-coep-google-docs-iframe-dan-diagnosis-token-live]]
+- Terkait: [[PRD]] · [[TRD]] · [[Coora - Memori Proyek]]
 
 ## Konteks dan perubahan
 
