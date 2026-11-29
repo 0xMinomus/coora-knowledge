@@ -2,7 +2,7 @@
   <img src="assets/coora-banner.png" alt="Coora Knowledge Vault" width="760" />
 </p>
 
-<h3 align="center">Shared product specification, technical design, QA evidence, and cross-session memory vault for Team 0xAlpha.</h3>
+<h3 align="center">Shared Obsidian memory vault linking Team 0xAlpha's product specs, technical design, QA evidence, and cross-session notes.</h3>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-green.svg" alt="License: Apache-2.0" /></a>
@@ -31,6 +31,7 @@
 
 - [About](#about)
 - [STACK 2026 and Team 0xAlpha](#stack-2026-and-team-0xalpha)
+- [Shared Obsidian Memory Graph](#shared-obsidian-memory-graph)
 - [Repository layout](#repository-layout)
 - [Workspace setup](#workspace-setup)
 - [Governance and Data Hygiene](#governance-and-data-hygiene)
@@ -40,7 +41,7 @@
 
 ## About
 
-`coora-knowledge` is the single source of truth for **Coora Student Space**. Instead of duplicating specs inside code repositories, it centralizes the Product Requirements Document (`[[PRD]]`), Technical Requirements Document (`[[TRD]]`), competition roadmap, reference PDFs, automated link/checksum verification tools, and append-only engineering session logs (`Memori/`).
+`coora-knowledge` is **Team 0xAlpha's shared Obsidian memory vault** for **Coora Student Space**. Instead of burying context in private chat threads or duplicating specs inside code repositories, it gives both human teammates and coding agents one linked Markdown workspace to record, trace, and read each other's decisions, architecture updates (`[[PRD]]`, `[[TRD]]`), QA evidence, and session handoffs (`Memori/`).
 
 Working vault notes and internal discussions are kept in Indonesian for fast team collaboration, while competition deliverables (Proposal, Video, Backlog, and this README) are published in English per competition guidelines. Remember that `PRD.md` and `TRD.md` define internal specifications and designs, whereas code tests and live snapshots in `coora-frontend` and `coora-backend` serve as implementation proof.
 
@@ -62,6 +63,14 @@ Working vault notes and internal discussions are kept in Indonesian for fast tea
   1. **AI audio-room summary and task delegation:** consent prompt, temporary LiveKit audio capture sent to server-side Gemini within a 60 min/user/day free cap, temporary buffer deletion after processing, and bilingual ID/EN extraction with edit/undo.
   2. **Voice room camera and screen sharing:** camera toggle (off by default on join) and screen/window/tab sharing inside LiveKit rooms with zero video recording.
   3. **Expanded workspace files and built-in tools:** Google Forms, Keep, and Colab connectors with external link fallback, plus workspace notepad and drawing canvas stored in PostgreSQL.
+
+## Shared Obsidian Memory Graph
+
+Every team member and AI assistant writes uniquely named session notes under `Memori/<area>/` linked back via WikiLinks to core documents (`[[PRD]]`, `[[TRD]]`, `[[Coora - Memori Proyek]]`, and `[[Coora - Roadmap Semifinal dan Final]]`). Opening this repository in Obsidian shows the complete knowledge graph across frontend, backend, QA, and PM work, while `python3 tools/check_vault.py` enforces zero broken links before every push:
+
+<p align="center">
+  <img src="assets/obsidian-graph.jpg" alt="Obsidian graph view connecting Coora specs and shared team memory notes" width="900" />
+</p>
 
 ## Repository layout
 
