@@ -1,35 +1,136 @@
-# Coora Student Space — vault tim 0xAlpha
+<p align="center">
+  <img src="assets/coora-banner.png" alt="Coora Knowledge Vault" width="760" />
+</p>
 
-Status 19 November 2026: **lolos Semifinal**, berdasarkan laporan Andika.
-Acuan produk terbaru adalah PDF abstrak final yang diberikan Andika, bukan draf Google Docs lama.
-Mulai dari [[Coora - Memori Proyek]], [[PRD]], [[TRD]], dan [[Coora - Roadmap Semifinal dan Final]].
-Aturan kerja: [[AGENTS]] dan [[Coora - Protokol Memori Bersama]].
+<h3 align="center">Shared product specification, technical design, QA evidence, and cross-session memory vault for Team 0xAlpha.</h3>
 
-## Repository private
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-green.svg" alt="License: Apache-2.0" /></a>
+  <img src="https://img.shields.io/badge/vault-Obsidian_Markdown-7C3AED.svg" alt="Obsidian Vault" />
+  <img src="https://img.shields.io/badge/team-0xAlpha-111827.svg" alt="Team 0xAlpha" />
+  <a href="#stack-2026-and-team-0xalpha"><img src="https://img.shields.io/badge/GDGoC_ITB-STACK_2026_Semifinalist-2563EB.svg" alt="GDGoC ITB STACK 2026 Semifinalist" /></a>
+</p>
 
-- Frontend: https://github.com/0xMinomus/coora-frontend
-- Backend: https://github.com/0xMinomus/coora-backend
-- Vault ini: https://github.com/0xMinomus/coora-knowledge
+<p align="center">
+  <a href="https://www.coora.tech"><strong>Live App</strong></a>
+  ·
+  <a href="https://github.com/0xMinomus/coora-frontend">Frontend Repo</a>
+  ·
+  <a href="https://github.com/0xMinomus/coora-backend">Backend Repo</a>
+  ·
+  <a href="https://docs.google.com/spreadsheets/d/1y-TBDJ3jktmKYRJ3drRd7oOPcBsDioP-0gcoWA2aeSQ/edit">QA Log (10/10)</a>
+  ·
+  <a href="https://docs.google.com/spreadsheets/d/1uayOfMc37_R8AMjUISCHCv_kG3CkYfFlu0mCPVlzy2A/edit#gid=512864113">Public Backlog</a>
+  ·
+  <a href="https://drive.google.com/drive/folders/1fWxvbUeUnuXVsB0xnOVbVnyhI3I7-6T6">UI Screenshots</a>
+</p>
 
-Isi dokumen disiapkan dengan bantuan Codex pada 19 November 2026.
-PRD/TRD adalah rancangan internal untuk ditinjau manusia, bukan bukti implementasi.
-Kode produk belum dibuat oleh proses bootstrap ini.
+---
 
-## Buka workspace
+## Table of contents
 
-Clone ketiganya berdampingan. Buka folder coora-knowledge sebagai vault Obsidian.
-Jangan membuat salinan PRD/TRD yang diedit terpisah di repo kode.
+- [About](#about)
+- [STACK 2026 and Team 0xAlpha](#stack-2026-and-team-0xalpha)
+- [Repository layout](#repository-layout)
+- [Workspace setup](#workspace-setup)
+- [Governance and Data Hygiene](#governance-and-data-hygiene)
+- [Contributing](#contributing)
+- [Code of Conduct](#code-of-conduct)
+- [Security](#security)
+- [License](#license)
 
-~~~sh
+## About
+
+`coora-knowledge` is the single source of truth for **Coora Student Space**. Instead of duplicating specs inside code repositories, it centralizes the Product Requirements Document (`[[PRD]]`), Technical Requirements Document (`[[TRD]]`), competition roadmap, reference PDFs, automated link/checksum verification tools, and append-only engineering session logs (`Memori/`).
+
+Working vault notes and internal discussions are kept in Indonesian for fast team collaboration, while competition deliverables (Proposal, Video, Backlog, and this README) are published in English per competition guidelines. Remember that `PRD.md` and `TRD.md` define internal specifications and designs, whereas code tests and live snapshots in `coora-frontend` and `coora-backend` serve as implementation proof.
+
+## STACK 2026 and Team 0xAlpha
+
+**Coora Student Space** is Team `0xAlpha`'s entry for **STACK 2026** (Case 1: Smarter Campus and Learning), organized by **Google Developer Groups on Campus, Institut Teknologi Bandung (GDGoC ITB)**. We thank the GDGoC ITB organizing committee and mentors for structuring a competition that values working software, honest data reporting, and transparent documentation.
+
+| Member | GitHub | Role |
+|---|---|---|
+| I Komang Andika Putra | `@0xMinomus` | Leader / Product Manager |
+| A.A. Anggra Krishna Dananjaya | `@NeffexRa` | UI/UX and Frontend |
+| Art Darrell Ridel Rumagit | `@adrr-dev` | Backend and Database |
+| Kadek Sabda Abilian | - | QA and UX |
+
+### Scope boundary: Semifinal vs Final Day
+
+- **Semifinal Core (Built and Live on `https://www.coora.tech`):** Google Sign-In (PKCE S256), multi-workspace Kanban board, real-time WebSocket chat with attachments and voice notes, Calendar with group Availability intersection (`FR-19`), Keep-Alive Google Workspace file embeds (`drive.file`), LiveKit voice rooms, YouTube Music Jam, Web Push, and all `17` `Semifinal Freeze (29-30 Nov)` backlog items fixed or improved.
+- **Planned for Final Day (19 December 2026, Not Built Yet):**
+  1. **AI audio-room summary and task delegation:** consent prompt, temporary LiveKit audio capture sent to server-side Gemini within a 60 min/user/day free cap, temporary buffer deletion after processing, and bilingual ID/EN extraction with edit/undo.
+  2. **Voice room camera and screen sharing:** camera toggle (off by default on join) and screen/window/tab sharing inside LiveKit rooms with zero video recording.
+  3. **Expanded workspace files and built-in tools:** Google Forms, Keep, and Colab connectors with external link fallback, plus workspace notepad and drawing canvas stored in PostgreSQL.
+
+## Repository layout
+
+<p align="center">
+  <img src="assets/repo-guide/coora-repo-guide.png" alt="Coora three-repository workspace layout" width="760" />
+</p>
+
+### Three-repository architecture
+
+| Repository | Purpose | Link |
+|---|---|---|
+| **coora-frontend** | Flutter Web + WASM client deployed on Vercel (`https://www.coora.tech`) | [0xMinomus/coora-frontend](https://github.com/0xMinomus/coora-frontend) |
+| **coora-backend** | Go 1.27 + Supabase PostgreSQL API (`https://api.coora.tech`) | [0xMinomus/coora-backend](https://github.com/0xMinomus/coora-backend) |
+| **coora-knowledge** (this vault) | Specs, competition references, QA records, and memory logs | [0xMinomus/coora-knowledge](https://github.com/0xMinomus/coora-knowledge) |
+
+### Key vault entry points
+
+- `[[Coora - Memori Proyek]]` · Current high-level project status and active milestones
+- `[[PRD]]` · Product Requirements Document aligned with the final competition abstract
+- `[[TRD]]` · Technical Requirements Document covering Go, Flutter WASM, PostgreSQL, and LiveKit
+- `[[Coora - Roadmap Semifinal dan Final]]` · Build schedule from Semifinal Freeze through Final Day
+- `[[Coora - Indeks Memori]]` · Chronological index of engineering, QA, and PM logs in `Memori/`
+- `[[Coora - Protokol Memori Bersama]]` · Worktree, branching, and append-only memory rules
+- `[[Coora - Sumber Acuan]]` · Authoritative competition source documents and checksums
+- `[[Coora - Status Repository]]` · Repository inventory and protection checklist
+- `[[AGENTS]]` · Shared operating instructions for team members and coding agents
+
+## Workspace setup
+
+Clone all three repositories side by side inside a single `coora-workspace/` folder. Opening `coora-knowledge/` as an Obsidian vault is optional.
+
+```sh
 mkdir coora-workspace
 cd coora-workspace
 gh repo clone 0xMinomus/coora-frontend
 gh repo clone 0xMinomus/coora-backend
 gh repo clone 0xMinomus/coora-knowledge
-~~~
+```
 
-Repo sudah/belum tersedia dan proteksi GitHub: lihat [[Coora - Status Repository]].
-Bukti sumber dan checksum: [[Coora - Sumber Acuan]].
-Berkas lama sebelum penyelarasan disimpan di Arsip/2026-11-19-sebelum-build.
-Arsip tidak menjadi instruksi atau spesifikasi aktif.
-Data survei mentah, kredensial, keluaran lama, dan konfigurasi pribadi Obsidian tidak dipublikasikan.
+Before pushing changes to `coora-knowledge`, verify all WikiLinks, reference PDF checksums, and tooling unit tests:
+
+```sh
+cd coora-knowledge
+python3 tools/check_vault.py
+python3 -m unittest discover -s tools
+```
+
+## Governance and Data Hygiene
+
+- **Isolated worktrees and append-only memory:** Team members create unique session records via `python3 tools/new_memory.py --area <frontend|backend|qa|pm> ...` from dedicated `memory/<area>/<id>` branches to prevent merge conflicts across concurrent sessions.
+- **Protected files:** `AGENTS.md` across all three repositories must not be edited or deleted without explicit approval from `@0xMinomus`. Read-only competition PDFs in `references/` (`0xAlpha_Abstract.pdf` and `Handbook STACK 2026.pdf`) are checksum-locked via `references/SHA256SUMS`.
+- **Archived history:** Pre-build bootstrap drafts remain read-only under `Arsip/2026-11-19-sebelum-build/` and are not active specifications.
+- **No PII or secrets:** Raw survey CSVs, respondent emails/phone numbers, `.env` credentials, OAuth client secrets, and local Obsidian `.obsidian/` configs are excluded from the repository.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). During STACK 2026 (November to December 2026), commits remain restricted to Team `0xAlpha` per competition rules.
+
+## Code of Conduct
+
+This repository follows our [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Security
+
+See [SECURITY.md](SECURITY.md) for data-hygiene guarantees and private vulnerability reporting.
+
+## License
+
+Original documentation, markdown notes, and Python verification scripts authored by Team `0xAlpha` are licensed under the Apache License, Version 2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
+
+Competition reference documents included in `references/` (such as `references/Handbook STACK 2026.pdf`) remain the copyright of **GDGoC ITB** and are included solely as read-only reference snapshots, excluded from the Apache-2.0 grant.

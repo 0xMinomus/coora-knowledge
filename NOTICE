@@ -1,0 +1,15 @@
+Coora Student Space (Knowledge Vault)
+Copyright 2026 Team 0xAlpha
+
+Built for STACK 2026 (Case 1: Smarter Campus and Learning),
+organized by Google Developer Groups on Campus, Institut Teknologi Bandung (GDGoC ITB).
+
+This repository contains product requirements, technical design records,
+QA documentation, and tooling authored by Team 0xAlpha under the
+Apache License, Version 2.0.
+
+Third-party and reference exclusions:
+- references/Handbook STACK 2026.pdf is copyright GDGoC ITB and is included
+  read-only as a competition reference document, not covered by this license.
+- No raw survey exports, credentials, OAuth tokens, or personal data of
+  public test respondents are published in this repository.
