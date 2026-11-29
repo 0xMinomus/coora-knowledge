@@ -59,7 +59,7 @@ Working vault notes and internal discussions are kept in Indonesian for fast tea
 ### Scope boundary: Semifinal vs Final Day
 
 - **Semifinal Core (Built and Live on `https://www.coora.tech`):** Google Sign-In (PKCE S256), multi-workspace Kanban board, real-time WebSocket chat with attachments and voice notes, Calendar with group Availability intersection (`FR-19`), Keep-Alive Google Workspace file embeds (`drive.file`), LiveKit voice rooms, YouTube Music Jam, Web Push, and all `17` `Semifinal Freeze (29-30 Nov)` backlog items fixed or improved.
-- **Planned for Final Day (19 December 2026, Not Built Yet):**
+- **Planned for Final Day (16 December 2026, Not Built Yet):**
   1. **AI audio-room summary and task delegation:** consent prompt, temporary LiveKit audio capture sent to server-side Gemini within a 60 min/user/day free cap, temporary buffer deletion after processing, and bilingual ID/EN extraction with edit/undo.
   2. **Voice room camera and screen sharing:** camera toggle (off by default on join) and screen/window/tab sharing inside LiveKit rooms with zero video recording.
   3. **Expanded workspace files and built-in tools:** Google Forms, Keep, and Colab connectors with external link fallback, plus workspace notepad and drawing canvas stored in PostgreSQL.
