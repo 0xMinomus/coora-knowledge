@@ -34,7 +34,6 @@
 - [Repository layout](#repository-layout)
 - [Workspace setup](#workspace-setup)
 - [Governance and Data Hygiene](#governance-and-data-hygiene)
-- [Contributing](#contributing)
 - [Code of Conduct](#code-of-conduct)
 - [Security](#security)
 - [License](#license)
@@ -116,10 +115,6 @@ python3 -m unittest discover -s tools
 - **Protected files:** `AGENTS.md` across all three repositories must not be edited or deleted without explicit approval from `@0xMinomus`. Read-only competition PDFs in `references/` (`0xAlpha_Abstract.pdf` and `Handbook STACK 2026.pdf`) are checksum-locked via `references/SHA256SUMS`.
 - **Archived history:** Pre-build bootstrap drafts remain read-only under `Arsip/2026-11-19-sebelum-build/` and are not active specifications.
 - **No PII or secrets:** Raw survey CSVs, respondent emails/phone numbers, `.env` credentials, OAuth client secrets, and local Obsidian `.obsidian/` configs are excluded from the repository.
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). During STACK 2026 (November to December 2026), commits remain restricted to Team `0xAlpha` per competition rules.
 
 ## Code of Conduct
 
